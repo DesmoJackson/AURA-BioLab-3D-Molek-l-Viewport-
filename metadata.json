@@ -1,0 +1,6 @@
+{
+  "name": "AURA // BioLab – Interaktiver AlphaFold-Co-Pilot",
+  "description": "Interaktives wissenschaftliches Strukturbiologie-Dashboard mit Live-AlphaFold- & UniProt-Pipeline, 3D-Molekül-Viewport und sprachgesteuertem KI-Co-Pilot Aura.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
